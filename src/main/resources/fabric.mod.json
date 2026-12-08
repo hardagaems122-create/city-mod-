@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "citybuilder",
+  "version": "${version}",
+  "name": "City Builder",
+  "description": "City management HUD and build menu: money, electricity, water, population.",
+  "authors": ["Me"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.citybuilder.CityBuilderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
